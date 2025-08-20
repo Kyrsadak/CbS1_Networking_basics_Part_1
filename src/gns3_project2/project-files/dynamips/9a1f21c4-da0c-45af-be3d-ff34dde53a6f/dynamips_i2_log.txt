@@ -1,0 +1,70 @@
+Aug 20 11:50:13.026 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Aug 20 11:50:13.026 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 32843.
+Aug 20 11:50:13.033 HYPERVISOR: exec_cmd: hypervisor version 
+Aug 20 11:50:13.034 HYPERVISOR: exec_cmd: hypervisor working_dir /home/alvinamy/GNS3/projects/task2_project/project-files/dynamips 
+Aug 20 11:50:13.034 GENERAL: working_dir=/home/alvinamy/GNS3/projects/task2_project/project-files/dynamips
+Aug 20 11:50:13.034 HYPERVISOR: exec_cmd: hypervisor working_dir /home/alvinamy/GNS3/projects/task2_project/project-files/dynamips/7be02d90-432d-42db-afb6-c5c1d1ef6e76 
+Aug 20 11:50:13.034 GENERAL: working_dir=/home/alvinamy/GNS3/projects/task2_project/project-files/dynamips/7be02d90-432d-42db-afb6-c5c1d1ef6e76
+Aug 20 11:50:13.034 HYPERVISOR: exec_cmd: vm create R2 2 c3745 
+Aug 20 11:50:13.034 VM: VM R2 created.
+Aug 20 11:50:13.034 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+Aug 20 11:50:13.035 HYPERVISOR: exec_cmd: c3745 get_mac_addr R2 
+Aug 20 11:50:13.035 HYPERVISOR: exec_cmd: vm set_ios R2 /home/alvinamy/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Aug 20 11:50:13.035 HYPERVISOR: exec_cmd: vm set_ram R2 256 
+Aug 20 11:50:13.036 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+Aug 20 11:50:13.036 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Aug 20 11:50:13.105 HYPERVISOR: exec_cmd: vm set_ios R2 /home/alvinamy/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Aug 20 11:50:26.375 HYPERVISOR: exec_cmd: nio create_udp udp-f5b6a199-8269-4d31-b9aa-5d34b99ba60f 10004 127.0.0.1 10005 
+Aug 20 11:50:26.587 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-f5b6a199-8269-4d31-b9aa-5d34b99ba60f 
+Aug 20 11:50:26.588 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 11:54:03.205 HYPERVISOR: exec_cmd: nio create_udp udp-62b7b85f-469f-47c9-8d27-a008a69f84cb 10010 127.0.0.1 10011 
+Aug 20 11:54:03.207 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-62b7b85f-469f-47c9-8d27-a008a69f84cb 
+Aug 20 11:54:03.207 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 11:54:07.424 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 11:54:07.424 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 0 
+Aug 20 11:54:07.427 HYPERVISOR: exec_cmd: nio delete udp-62b7b85f-469f-47c9-8d27-a008a69f84cb 
+Aug 20 11:54:11.085 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 11:54:11.086 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 1 
+Aug 20 11:54:11.088 HYPERVISOR: exec_cmd: nio delete udp-f5b6a199-8269-4d31-b9aa-5d34b99ba60f 
+Aug 20 11:54:17.517 HYPERVISOR: exec_cmd: nio create_udp udp-fbb264bb-e99f-4c42-b12a-cc9db56e6a85 10002 127.0.0.1 10003 
+Aug 20 11:54:17.519 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-fbb264bb-e99f-4c42-b12a-cc9db56e6a85 
+Aug 20 11:54:17.520 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 12:53:17.663 HYPERVISOR: exec_cmd: vm create Ghost 0 c3745 
+Aug 20 12:53:17.663 VM: VM Ghost created.
+Aug 20 12:53:17.663 HYPERVISOR: exec_cmd: vm set_ios Ghost /home/alvinamy/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Aug 20 12:53:17.664 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Aug 20 12:53:17.664 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost /home/alvinamy/GNS3/projects/task2_project/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Aug 20 12:53:17.664 HYPERVISOR: exec_cmd: vm set_ram Ghost 256 
+Aug 20 12:53:17.664 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Aug 20 12:53:17.665 HYPERVISOR: exec_cmd: vm set_config Ghost configs/i0_startup-config.cfg 
+Aug 20 12:53:17.665 HYPERVISOR: exec_cmd: vm start Ghost 
+Aug 20 12:53:17.960 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Aug 20 12:53:17.961 HYPERVISOR: exec_cmd: vm stop Ghost 
+Aug 20 12:53:18.114 VM: VM Ghost shutdown.
+Aug 20 12:53:18.115 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Aug 20 12:53:18.116 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Aug 20 12:53:18.116 VM: VM Ghost destroyed.
+Aug 20 12:53:18.117 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Aug 20 12:53:18.117 HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/alvinamy/GNS3/projects/task2_project/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Aug 20 12:53:18.117 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 12:53:18.118 HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+Aug 20 12:53:18.118 HYPERVISOR: exec_cmd: vm start R2 
+Aug 20 12:55:38.830 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Aug 20 12:55:38.831 HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/alvinamy/GNS3/projects/task2_project/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Aug 20 12:55:38.831 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 12:55:44.931 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 12:55:44.931 HYPERVISOR: exec_cmd: vm stop R2 
+Aug 20 12:55:44.964 VM: VM R2 shutdown.
+Aug 20 12:55:44.964 HYPERVISOR: exec_cmd: vm extract_config R2 
+Aug 20 12:55:48.107 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Aug 20 12:55:48.108 HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/alvinamy/GNS3/projects/task2_project/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Aug 20 12:55:48.108 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 12:55:48.108 HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+Aug 20 12:55:48.109 HYPERVISOR: exec_cmd: vm start R2 
+Aug 20 12:56:18.037 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Aug 20 12:56:18.038 HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/alvinamy/GNS3/projects/task2_project/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Aug 20 12:56:18.038 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 13:00:47.201 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 20 13:00:47.202 HYPERVISOR: exec_cmd: vm stop R2 
+Aug 20 13:00:47.295 VM: VM R2 shutdown.
+Aug 20 13:00:47.297 HYPERVISOR: exec_cmd: vm extract_config R2 

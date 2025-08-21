@@ -4,8 +4,8 @@
     "auto_start": false,
     "drawing_grid_size": 25,
     "grid_size": 75,
-    "name": "gns3_project2",
-    "project_id": "75adf26a-1766-4c64-a951-f5250a007c90",
+    "name": "gns3_project_2",
+    "project_id": "c8a94b24-85cb-4eba-b9e9-19ae500b2f85",
     "revision": 9,
     "scene_height": 1000,
     "scene_width": 2000,
@@ -20,7 +20,7 @@
         "links": [
             {
                 "filters": {},
-                "link_id": "5a0994b8-36e0-4fbd-bb74-e4c64faf3e6c",
+                "link_id": "4dab23d1-18e7-421a-a5b5-e7759e6099dc",
                 "link_style": {},
                 "nodes": [
                     {
@@ -30,9 +30,9 @@
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f0/0",
                             "x": -6,
-                            "y": 19
+                            "y": 18
                         },
-                        "node_id": "6e333eec-57ba-4f63-a713-ed05067fc3ac",
+                        "node_id": "f417ddb2-1f47-41de-b49b-5fd0d5a0ac9c",
                         "port_number": 0
                     },
                     {
@@ -42,9 +42,9 @@
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f0/0",
                             "x": 72,
-                            "y": 24
+                            "y": 25
                         },
-                        "node_id": "1c6b5a73-e80f-409b-aaa9-b5b9800ca5b6",
+                        "node_id": "e68dc95d-67af-4104-9b24-43fef1b28bb6",
                         "port_number": 0
                     }
                 ],
@@ -54,8 +54,8 @@
         "nodes": [
             {
                 "compute_id": "local",
-                "console": 5000,
-                "console_auto_start": true,
+                "console": 5002,
+                "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
                 "first_port_name": null,
@@ -69,7 +69,7 @@
                 },
                 "locked": false,
                 "name": "R1",
-                "node_id": "1c6b5a73-e80f-409b-aaa9-b5b9800ca5b6",
+                "node_id": "e68dc95d-67af-4104-9b24-43fef1b28bb6",
                 "node_type": "dynamips",
                 "port_name_format": "Ethernet{0}",
                 "port_segment_size": 0,
@@ -87,7 +87,7 @@
                     "image": "c3745-adventerprisek9-mz.124-25.image",
                     "image_md5sum": "96a2858f5f1268d48ac8b0acd595fe09",
                     "iomem": 5,
-                    "mac_addr": "c401.b4eb.0000",
+                    "mac_addr": "c401.8c06.0000",
                     "mmap": true,
                     "nvram": 256,
                     "platform": "c3745",
@@ -107,13 +107,13 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "3e3f8e89-3157-43f8-ac1e-b23b7ce5f380",
                 "width": 66,
-                "x": -229,
-                "y": -466,
+                "x": -659,
+                "y": -321,
                 "z": 1
             },
             {
                 "compute_id": "local",
-                "console": 5001,
+                "console": 5003,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -128,7 +128,7 @@
                 },
                 "locked": false,
                 "name": "R2",
-                "node_id": "6e333eec-57ba-4f63-a713-ed05067fc3ac",
+                "node_id": "f417ddb2-1f47-41de-b49b-5fd0d5a0ac9c",
                 "node_type": "dynamips",
                 "port_name_format": "Ethernet{0}",
                 "port_segment_size": 0,
@@ -146,7 +146,7 @@
                     "image": "c3745-adventerprisek9-mz.124-25.image",
                     "image_md5sum": "96a2858f5f1268d48ac8b0acd595fe09",
                     "iomem": 5,
-                    "mac_addr": "c402.b509.0000",
+                    "mac_addr": "c402.8c2d.0000",
                     "mmap": true,
                     "nvram": 256,
                     "platform": "c3745",
@@ -166,8 +166,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "3e3f8e89-3157-43f8-ac1e-b23b7ce5f380",
                 "width": 66,
-                "x": 149,
-                "y": -439,
+                "x": -356,
+                "y": -298,
                 "z": 1
             }
         ]

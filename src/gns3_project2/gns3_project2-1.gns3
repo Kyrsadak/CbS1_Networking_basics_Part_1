@@ -4,8 +4,8 @@
     "auto_start": false,
     "drawing_grid_size": 25,
     "grid_size": 75,
-    "name": "gns3_project_2",
-    "project_id": "c8a94b24-85cb-4eba-b9e9-19ae500b2f85",
+    "name": "gns3_project2-1",
+    "project_id": "a73ce1a0-b2d5-40b4-8d50-d0f206e398ff",
     "revision": 9,
     "scene_height": 1000,
     "scene_width": 2000,
@@ -20,7 +20,7 @@
         "links": [
             {
                 "filters": {},
-                "link_id": "4dab23d1-18e7-421a-a5b5-e7759e6099dc",
+                "link_id": "fbb6532d-a455-443c-a197-7e6a07bafcab",
                 "link_style": {},
                 "nodes": [
                     {
@@ -29,10 +29,10 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f0/0",
-                            "x": -6,
-                            "y": 18
+                            "x": 72,
+                            "y": 26
                         },
-                        "node_id": "f417ddb2-1f47-41de-b49b-5fd0d5a0ac9c",
+                        "node_id": "21ed83cc-1c16-4ba4-99c1-3286e1d3788f",
                         "port_number": 0
                     },
                     {
@@ -41,10 +41,10 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f0/0",
-                            "x": 72,
-                            "y": 25
+                            "x": -6,
+                            "y": 17
                         },
-                        "node_id": "e68dc95d-67af-4104-9b24-43fef1b28bb6",
+                        "node_id": "35dcda6e-7f27-4101-8a06-9d19e4751788",
                         "port_number": 0
                     }
                 ],
@@ -69,7 +69,7 @@
                 },
                 "locked": false,
                 "name": "R1",
-                "node_id": "e68dc95d-67af-4104-9b24-43fef1b28bb6",
+                "node_id": "21ed83cc-1c16-4ba4-99c1-3286e1d3788f",
                 "node_type": "dynamips",
                 "port_name_format": "Ethernet{0}",
                 "port_segment_size": 0,
@@ -87,7 +87,7 @@
                     "image": "c3745-adventerprisek9-mz.124-25.image",
                     "image_md5sum": "96a2858f5f1268d48ac8b0acd595fe09",
                     "iomem": 5,
-                    "mac_addr": "c401.8c06.0000",
+                    "mac_addr": "c401.a65e.0000",
                     "mmap": true,
                     "nvram": 256,
                     "platform": "c3745",
@@ -107,8 +107,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "3e3f8e89-3157-43f8-ac1e-b23b7ce5f380",
                 "width": 66,
-                "x": -659,
-                "y": -321,
+                "x": -567,
+                "y": -125,
                 "z": 1
             },
             {
@@ -128,7 +128,7 @@
                 },
                 "locked": false,
                 "name": "R2",
-                "node_id": "f417ddb2-1f47-41de-b49b-5fd0d5a0ac9c",
+                "node_id": "35dcda6e-7f27-4101-8a06-9d19e4751788",
                 "node_type": "dynamips",
                 "port_name_format": "Ethernet{0}",
                 "port_segment_size": 0,
@@ -146,7 +146,7 @@
                     "image": "c3745-adventerprisek9-mz.124-25.image",
                     "image_md5sum": "96a2858f5f1268d48ac8b0acd595fe09",
                     "iomem": 5,
-                    "mac_addr": "c402.8c2d.0000",
+                    "mac_addr": "c402.a67c.0000",
                     "mmap": true,
                     "nvram": 256,
                     "platform": "c3745",
@@ -166,8 +166,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "3e3f8e89-3157-43f8-ac1e-b23b7ce5f380",
                 "width": 66,
-                "x": -356,
-                "y": -298,
+                "x": -222,
+                "y": -88,
                 "z": 1
             }
         ]

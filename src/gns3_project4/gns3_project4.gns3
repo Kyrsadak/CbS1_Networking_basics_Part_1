@@ -4,8 +4,8 @@
     "auto_start": false,
     "drawing_grid_size": 25,
     "grid_size": 75,
-    "name": "gns3_project_4",
-    "project_id": "b92a6284-abe4-4df7-8e50-e58bea2fc145",
+    "name": "example",
+    "project_id": "05591767-130f-4bdd-9c58-3e6e26c600c9",
     "revision": 9,
     "scene_height": 1000,
     "scene_width": 2000,
@@ -20,7 +20,7 @@
         "links": [
             {
                 "filters": {},
-                "link_id": "a8476695-ef91-4bc6-8b90-4a9f0c4e60a5",
+                "link_id": "98f61d06-2ba3-4ab5-9a4e-2ca9b3457e86",
                 "link_style": {},
                 "nodes": [
                     {
@@ -32,7 +32,7 @@
                             "x": 72,
                             "y": 27
                         },
-                        "node_id": "784f1b42-ed15-4ee0-83cb-e5d512099d6f",
+                        "node_id": "5eccd810-97df-4def-b0ac-4ba64964a4af",
                         "port_number": 0
                     },
                     {
@@ -44,7 +44,7 @@
                             "x": -6,
                             "y": 16
                         },
-                        "node_id": "0d8ba89b-d56b-401c-94c2-53302c08b302",
+                        "node_id": "0714cc32-98de-48b4-a79b-5149a183e031",
                         "port_number": 0
                     }
                 ],
@@ -69,7 +69,7 @@
                 },
                 "locked": false,
                 "name": "R1",
-                "node_id": "784f1b42-ed15-4ee0-83cb-e5d512099d6f",
+                "node_id": "5eccd810-97df-4def-b0ac-4ba64964a4af",
                 "node_type": "dynamips",
                 "port_name_format": "Ethernet{0}",
                 "port_segment_size": 0,
@@ -128,7 +128,7 @@
                 },
                 "locked": false,
                 "name": "R2",
-                "node_id": "0d8ba89b-d56b-401c-94c2-53302c08b302",
+                "node_id": "0714cc32-98de-48b4-a79b-5149a183e031",
                 "node_type": "dynamips",
                 "port_name_format": "Ethernet{0}",
                 "port_segment_size": 0,

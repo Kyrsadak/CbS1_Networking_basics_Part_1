@@ -4,8 +4,8 @@
     "auto_start": false,
     "drawing_grid_size": 25,
     "grid_size": 75,
-    "name": "gns3_project2_final",
-    "project_id": "7994e090-c3b6-4c53-8e02-f4d11074711e",
+    "name": "gns3_project2",
+    "project_id": "75adf26a-1766-4c64-a951-f5250a007c90",
     "revision": 9,
     "scene_height": 1000,
     "scene_width": 2000,
@@ -20,7 +20,7 @@
         "links": [
             {
                 "filters": {},
-                "link_id": "3b08f979-7a14-4342-8584-ad2299e6f0e1",
+                "link_id": "5a0994b8-36e0-4fbd-bb74-e4c64faf3e6c",
                 "link_style": {},
                 "nodes": [
                     {
@@ -32,7 +32,7 @@
                             "x": -6,
                             "y": 19
                         },
-                        "node_id": "9a1f21c4-da0c-45af-be3d-ff34dde53a6f",
+                        "node_id": "6e333eec-57ba-4f63-a713-ed05067fc3ac",
                         "port_number": 0
                     },
                     {
@@ -44,7 +44,7 @@
                             "x": 72,
                             "y": 24
                         },
-                        "node_id": "0460e20b-feb7-46b6-8dec-eb5725e4821a",
+                        "node_id": "1c6b5a73-e80f-409b-aaa9-b5b9800ca5b6",
                         "port_number": 0
                     }
                 ],
@@ -54,7 +54,7 @@
         "nodes": [
             {
                 "compute_id": "local",
-                "console": 5002,
+                "console": 5000,
                 "console_auto_start": true,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -69,7 +69,7 @@
                 },
                 "locked": false,
                 "name": "R1",
-                "node_id": "0460e20b-feb7-46b6-8dec-eb5725e4821a",
+                "node_id": "1c6b5a73-e80f-409b-aaa9-b5b9800ca5b6",
                 "node_type": "dynamips",
                 "port_name_format": "Ethernet{0}",
                 "port_segment_size": 0,
@@ -113,7 +113,7 @@
             },
             {
                 "compute_id": "local",
-                "console": 5003,
+                "console": 5001,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -128,7 +128,7 @@
                 },
                 "locked": false,
                 "name": "R2",
-                "node_id": "9a1f21c4-da0c-45af-be3d-ff34dde53a6f",
+                "node_id": "6e333eec-57ba-4f63-a713-ed05067fc3ac",
                 "node_type": "dynamips",
                 "port_name_format": "Ethernet{0}",
                 "port_segment_size": 0,
